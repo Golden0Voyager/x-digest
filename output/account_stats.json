@@ -1,6 +1,6 @@
 {
   "geoffreyhinton": {
-    "first_seen": "2026-12-08T13:31:25.317005+00:00",
+    "first_seen": "2026-12-09T15:12:05.961982+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -11,7 +11,7 @@
     ]
   },
   "ylecun": {
-    "first_seen": "2026-12-08T13:31:40.214786+00:00",
+    "first_seen": "2026-12-09T15:12:17.402402+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -20,7 +20,7 @@
     "tweet_counts_history": []
   },
   "ilyasut": {
-    "first_seen": "2026-12-08T13:31:56.166054+00:00",
+    "first_seen": "2026-12-09T15:12:37.548824+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -31,7 +31,7 @@
     ]
   },
   "karpathy": {
-    "first_seen": "2026-12-08T13:32:11.323323+00:00",
+    "first_seen": "2026-12-09T15:12:48.387564+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -41,8 +41,17 @@
       0
     ]
   },
+  "drfeifei": {
+    "first_seen": "2026-12-09T15:12:50.408849+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
   "jeffdean": {
-    "first_seen": "2026-12-08T13:32:25.860653+00:00",
+    "first_seen": "2026-12-09T15:12:52.472385+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -52,19 +61,8 @@
       0
     ]
   },
-  "AndrewYNg": {
-    "first_seen": "2026-12-08T13:32:53.027800+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:30:00.560654+00:00",
-    "tweet_counts_history": [
-      1
-    ]
-  },
-  "drfeifei": {
-    "first_seen": "2026-12-08T13:32:55.970646+00:00",
+  "DrJimFan": {
+    "first_seen": "2026-12-09T15:13:20.683325+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -73,7 +71,7 @@
     "tweet_counts_history": []
   },
   "NathanLambert": {
-    "first_seen": "2026-12-08T13:33:17.506739+00:00",
+    "first_seen": "2026-12-09T15:13:20.965359+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -81,37 +79,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "MIT_CSAIL": {
-    "first_seen": "2026-12-08T13:33:22.787529+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "DrJimFan": {
-    "first_seen": "2026-12-08T13:33:29.316043+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "ScienceMagazine": {
-    "first_seen": "2026-12-08T13:33:48.264635+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:33:48.264635+00:00",
-    "tweet_counts_history": [
-      8
-    ]
-  },
-  "OriolVinyalsML": {
-    "first_seen": "2026-12-08T13:33:56.536017+00:00",
+  "AndrewYNg": {
+    "first_seen": "2026-12-09T15:13:22.793067+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -121,8 +90,19 @@
       0
     ]
   },
+  "ScienceMagazine": {
+    "first_seen": "2026-12-09T15:13:35.337539+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:13:35.337539+00:00",
+    "tweet_counts_history": [
+      9
+    ]
+  },
   "Nature": {
-    "first_seen": "2026-12-08T13:34:03.732880+00:00",
+    "first_seen": "2026-12-09T15:13:51.690382+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -130,8 +110,19 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
+  "MIT_CSAIL": {
+    "first_seen": "2026-12-09T15:13:52.758749+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
   "arxiv": {
-    "first_seen": "2026-12-08T13:34:19.012153+00:00",
+    "first_seen": "2026-12-09T15:13:53.591013+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -142,19 +133,8 @@
     ]
   },
   "denny_zhou": {
-    "first_seen": "2026-12-08T13:34:53.145791+00:00",
+    "first_seen": "2026-12-09T15:14:10.233221+00:00",
     "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "aidangomez": {
-    "first_seen": "2026-12-08T13:35:13.483174+00:00",
-    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -164,7 +144,7 @@
     ]
   },
   "StanfordHAI": {
-    "first_seen": "2026-12-08T13:35:21.242933+00:00",
+    "first_seen": "2026-12-09T15:14:24.745081+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -173,8 +153,19 @@
     "tweet_counts_history": []
   },
   "jasonwei": {
-    "first_seen": "2026-12-08T13:35:25.266404+00:00",
+    "first_seen": "2026-12-09T15:14:26.859471+00:00",
     "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "OriolVinyalsML": {
+    "first_seen": "2026-12-09T15:14:27.356597+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -184,19 +175,8 @@
     ]
   },
   "noamshazeer": {
-    "first_seen": "2026-12-08T13:35:56.063480+00:00",
+    "first_seen": "2026-12-09T15:14:43.160732+00:00",
     "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "ch402": {
-    "first_seen": "2026-12-08T13:36:18.710555+00:00",
-    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -206,27 +186,29 @@
     ]
   },
   "rasbt": {
-    "first_seen": "2026-12-08T13:36:26.445854+00:00",
+    "first_seen": "2026-12-09T15:14:57.970380+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:36:26.445854+00:00",
+    "last_tweet_date": "2026-12-09T15:14:57.970380+00:00",
     "tweet_counts_history": [
-      1
+      2
     ]
   },
-  "catthesuper": {
-    "first_seen": "2026-12-08T13:36:38.875499+00:00",
+  "aidangomez": {
+    "first_seen": "2026-12-09T15:15:03.604327+00:00",
     "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
     "last_tweet_date": null,
-    "tweet_counts_history": []
+    "tweet_counts_history": [
+      0
+    ]
   },
   "woj_zaremba": {
-    "first_seen": "2026-12-08T13:36:57.077562+00:00",
+    "first_seen": "2026-12-09T15:15:12.963748+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -236,8 +218,8 @@
       0
     ]
   },
-  "fchollet": {
-    "first_seen": "2026-12-08T13:37:23.107062+00:00",
+  "catthesuper": {
+    "first_seen": "2026-12-09T15:15:27.878334+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -246,49 +228,29 @@
     "tweet_counts_history": []
   },
   "demishassabis": {
-    "first_seen": "2026-12-08T13:37:29.108701+00:00",
+    "first_seen": "2026-12-09T15:15:29.620116+00:00",
     "total_scans": 1,
     "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "jackclarkSF": {
-    "first_seen": "2026-12-08T13:37:39.420223+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:32:45.871262+00:00",
+    "last_tweet_date": "2026-12-09T15:15:29.620116+00:00",
     "tweet_counts_history": [
-      2
+      1
     ]
-  },
-  "lilianweng": {
-    "first_seen": "2026-12-08T13:37:57.592179+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
   },
   "Aravind": {
-    "first_seen": "2026-12-08T13:38:00.616338+00:00",
+    "first_seen": "2026-12-09T15:15:44.740906+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:38:00.616338+00:00",
+    "last_tweet_date": "2026-12-09T15:15:44.740906+00:00",
     "tweet_counts_history": [
-      2
+      4
     ]
   },
-  "merett": {
-    "first_seen": "2026-12-08T13:38:22.190249+00:00",
+  "fchollet": {
+    "first_seen": "2026-12-09T15:15:59.326744+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -297,7 +259,7 @@
     "tweet_counts_history": []
   },
   "ASML1": {
-    "first_seen": "2026-12-08T13:38:43.880537+00:00",
+    "first_seen": "2026-12-09T15:16:13.674033+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -305,9 +267,38 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "quocleix": {
-    "first_seen": "2026-12-08T13:38:56.005395+00:00",
+  "lilianweng": {
+    "first_seen": "2026-12-09T15:16:30.139495+00:00",
     "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "Apple": {
+    "first_seen": "2026-12-09T15:16:43.122166+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "ch402": {
+    "first_seen": "2026-12-09T15:16:48.560418+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "Broadcom": {
+    "first_seen": "2026-12-09T15:16:57.806342+00:00",
+    "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -317,7 +308,7 @@
     ]
   },
   "pushmeet": {
-    "first_seen": "2026-12-08T13:39:10.901731+00:00",
+    "first_seen": "2026-12-09T15:17:01.971239+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -325,48 +316,19 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "Apple": {
-    "first_seen": "2026-12-08T13:39:14.877667+00:00",
+  "jackclarkSF": {
+    "first_seen": "2026-12-09T15:17:23.732346+00:00",
     "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "soumithchintala": {
-    "first_seen": "2026-12-08T13:39:43.973107+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "Broadcom": {
-    "first_seen": "2026-12-08T13:39:44.188836+00:00",
-    "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
     "last_tweet_date": null,
     "tweet_counts_history": [
       0
-    ]
-  },
-  "tegmark": {
-    "first_seen": "2026-12-08T13:40:10.642329+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:34:10.523612+00:00",
-    "tweet_counts_history": [
-      3
     ]
   },
   "HuggingFace": {
-    "first_seen": "2026-12-08T13:40:15.835120+00:00",
+    "first_seen": "2026-12-09T15:17:30.263751+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -376,19 +338,28 @@
       0
     ]
   },
+  "soumithchintala": {
+    "first_seen": "2026-12-09T15:17:36.799786+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
   "MicronTech": {
-    "first_seen": "2026-12-08T13:40:46.310986+00:00",
+    "first_seen": "2026-12-09T15:18:03.195115+00:00",
     "total_scans": 1,
     "success_scans": 1,
-    "empty_scans": 0,
+    "empty_scans": 1,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:40:46.310986+00:00",
+    "last_tweet_date": null,
     "tweet_counts_history": [
-      1
+      0
     ]
   },
-  "sama": {
-    "first_seen": "2026-12-08T13:40:54.655490+00:00",
+  "merett": {
+    "first_seen": "2026-12-09T15:18:08.333321+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -397,18 +368,49 @@
     "tweet_counts_history": []
   },
   "MistralAI": {
-    "first_seen": "2026-12-08T13:41:19.911124+00:00",
+    "first_seen": "2026-12-09T15:18:35.771474+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:41:19.911124+00:00",
+    "last_tweet_date": "2026-12-09T15:18:35.771474+00:00",
     "tweet_counts_history": [
       1
     ]
   },
-  "gdb": {
-    "first_seen": "2026-12-08T13:41:25.611032+00:00",
+  "quocleix": {
+    "first_seen": "2026-12-09T15:18:43.539372+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "sama": {
+    "first_seen": "2026-12-09T15:18:53.664283+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "OpenAI": {
+    "first_seen": "2026-12-09T15:19:06.048344+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:19:06.048344+00:00",
+    "tweet_counts_history": [
+      1
+    ]
+  },
+  "tegmark": {
+    "first_seen": "2026-12-09T15:19:18.759416+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -419,27 +421,7 @@
     ]
   },
   "elonmusk": {
-    "first_seen": "2026-12-08T13:41:29.818795+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "OpenAI": {
-    "first_seen": "2026-12-08T13:41:55.261331+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "nvidia": {
-    "first_seen": "2026-12-08T13:42:14.101835+00:00",
+    "first_seen": "2026-12-09T15:19:24.461773+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -448,29 +430,18 @@
     "tweet_counts_history": []
   },
   "Samsung": {
-    "first_seen": "2026-12-08T13:42:29.681362+00:00",
+    "first_seen": "2026-12-09T15:19:40.288392+00:00",
     "total_scans": 1,
     "success_scans": 1,
-    "empty_scans": 1,
+    "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": null,
+    "last_tweet_date": "2026-12-09T15:19:40.288392+00:00",
     "tweet_counts_history": [
-      0
+      2
     ]
   },
-  "DarioAmodei": {
-    "first_seen": "2026-12-08T13:42:43.945254+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Amazon": {
-    "first_seen": "2026-12-08T13:42:47.760425+00:00",
+  "nvidia": {
+    "first_seen": "2026-12-09T15:19:59.703394+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -479,7 +450,7 @@
     "tweet_counts_history": []
   },
   "StabilityAI": {
-    "first_seen": "2026-12-08T13:43:02.544986+00:00",
+    "first_seen": "2026-12-09T15:20:10.587084+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -489,39 +460,30 @@
       0
     ]
   },
-  "AristaNetworks": {
-    "first_seen": "2026-12-08T13:43:21.736074+00:00",
+  "gdb": {
+    "first_seen": "2026-12-09T15:20:33.121550+00:00",
     "total_scans": 2,
-    "success_scans": 0,
+    "success_scans": 1,
     "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:11:12.256686+00:00",
+    "tweet_counts_history": [
+      2
+    ]
   },
   "amasad": {
-    "first_seen": "2026-12-08T13:43:34.571708+00:00",
+    "first_seen": "2026-12-09T15:20:40.073696+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:43:34.571708+00:00",
+    "last_tweet_date": "2026-12-09T15:20:40.073696+00:00",
     "tweet_counts_history": [
       4
     ]
   },
-  "AMD": {
-    "first_seen": "2026-12-08T13:43:57.734053+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:35:17.107761+00:00",
-    "tweet_counts_history": [
-      1
-    ]
-  },
-  "cursor_ai": {
-    "first_seen": "2026-12-08T13:44:09.046644+00:00",
+  "Amazon": {
+    "first_seen": "2026-12-09T15:21:11.618927+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -529,9 +491,104 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "AnthropicAI": {
-    "first_seen": "2026-12-08T13:44:28.715938+00:00",
+  "cursor_ai": {
+    "first_seen": "2026-12-09T15:21:11.641313+00:00",
     "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "DarioAmodei": {
+    "first_seen": "2026-12-09T15:21:19.198358+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:11:40.291781+00:00",
+    "tweet_counts_history": [
+      1
+    ]
+  },
+  "hardmaru": {
+    "first_seen": "2026-12-09T15:21:28.206184+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:21:28.206184+00:00",
+    "tweet_counts_history": [
+      4
+    ]
+  },
+  "jerryjliu0": {
+    "first_seen": "2026-12-09T15:21:44.195654+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:21:44.195654+00:00",
+    "tweet_counts_history": [
+      7
+    ]
+  },
+  "AristaNetworks": {
+    "first_seen": "2026-12-09T15:21:47.242666+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "mattshumer_": {
+    "first_seen": "2026-12-09T15:22:00.824658+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:22:00.824658+00:00",
+    "tweet_counts_history": [
+      11
+    ]
+  },
+  "rauchg": {
+    "first_seen": "2026-12-09T15:22:15.689385+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:22:15.689385+00:00",
+    "tweet_counts_history": [
+      6
+    ]
+  },
+  "tim_cook": {
+    "first_seen": "2026-12-09T15:22:31.234748+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "AMD": {
+    "first_seen": "2026-12-09T15:22:37.040348+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:12:01.465456+00:00",
+    "tweet_counts_history": [
+      3
+    ]
+  },
+  "xAI": {
+    "first_seen": "2026-12-09T15:22:49.652491+00:00",
+    "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -541,151 +598,7 @@
     ]
   },
   "Google": {
-    "first_seen": "2026-12-08T13:44:36.318723+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "hardmaru": {
-    "first_seen": "2026-12-08T13:44:41.480157+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "AssaadRazzouk": {
-    "first_seen": "2026-12-08T13:45:02.519590+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:36:07.961548+00:00",
-    "tweet_counts_history": [
-      1
-    ]
-  },
-  "jerryjliu0": {
-    "first_seen": "2026-12-08T13:45:10.913671+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:45:10.913671+00:00",
-    "tweet_counts_history": [
-      4
-    ]
-  },
-  "intel": {
-    "first_seen": "2026-12-08T13:45:19.844127+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "mattshumer_": {
-    "first_seen": "2026-12-08T13:45:42.619755+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:45:42.619755+00:00",
-    "tweet_counts_history": [
-      3
-    ]
-  },
-  "Microsoft": {
-    "first_seen": "2026-12-08T13:45:56.592306+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "GoogleDeepMind": {
-    "first_seen": "2026-12-08T13:46:05.129767+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "rauchg": {
-    "first_seen": "2026-12-08T13:46:09.800945+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "LisaSu": {
-    "first_seen": "2026-12-08T13:46:36.737554+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "tim_cook": {
-    "first_seen": "2026-12-08T13:46:40.370661+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Kimi_Moonshot": {
-    "first_seen": "2026-12-08T13:46:41.183346+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "xAI": {
-    "first_seen": "2026-12-08T13:47:11.574469+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Midjourney": {
-    "first_seen": "2026-12-08T13:47:11.731387+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Qualcomm": {
-    "first_seen": "2026-12-08T13:47:12.773860+00:00",
+    "first_seen": "2026-12-09T15:22:59.619501+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -694,29 +607,29 @@
     "tweet_counts_history": []
   },
   "WIRED": {
-    "first_seen": "2026-12-08T13:47:45.957825+00:00",
+    "first_seen": "2026-12-09T15:23:07.602409+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:47:45.957825+00:00",
+    "last_tweet_date": "2026-12-09T15:23:07.602409+00:00",
     "tweet_counts_history": [
-      16
+      18
     ]
   },
   "dotey": {
-    "first_seen": "2026-12-08T13:48:17.122333+00:00",
+    "first_seen": "2026-12-09T15:23:24.810591+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:48:17.122333+00:00",
+    "last_tweet_date": "2026-12-09T15:23:24.810591+00:00",
     "tweet_counts_history": [
-      15
+      24
     ]
   },
-  "SoftBank_Group": {
-    "first_seen": "2026-12-08T13:48:17.888386+00:00",
+  "intel": {
+    "first_seen": "2026-12-09T15:23:34.408710+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -724,39 +637,63 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "OfficialLoganK": {
-    "first_seen": "2026-12-08T13:48:26.936150+00:00",
+  "LinusEkenstam": {
+    "first_seen": "2026-12-09T15:23:39.842231+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:23:39.842231+00:00",
+    "tweet_counts_history": [
+      17
+    ]
+  },
+  "AnthropicAI": {
+    "first_seen": "2026-12-09T15:23:55.796411+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:37:41.319776+00:00",
+    "last_tweet_date": "2026-12-09T16:12:21.108506+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
+  "casey": {
+    "first_seen": "2026-12-09T15:23:56.718050+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "lexfridman": {
+    "first_seen": "2026-12-09T15:24:10.651799+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "rowancheung": {
+    "first_seen": "2026-12-09T15:24:28.971685+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:24:28.971685+00:00",
     "tweet_counts_history": [
       1
     ]
   },
-  "LinusEkenstam": {
-    "first_seen": "2026-12-08T13:48:48.025334+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:48:48.025334+00:00",
-    "tweet_counts_history": [
-      11
-    ]
-  },
-  "Supermicro": {
-    "first_seen": "2026-12-08T13:48:51.660337+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "SKhynix": {
-    "first_seen": "2026-12-08T13:49:13.759405+00:00",
+  "AssaadRazzouk": {
+    "first_seen": "2026-12-09T15:24:39.149227+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -764,125 +701,52 @@
     "last_tweet_date": null,
     "tweet_counts_history": [
       0
-    ]
-  },
-  "casey": {
-    "first_seen": "2026-12-08T13:49:20.166927+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "arm": {
-    "first_seen": "2026-12-08T13:49:25.765543+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "lexfridman": {
-    "first_seen": "2026-12-08T13:49:50.734884+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "deepseek_ai": {
-    "first_seen": "2026-12-08T13:50:01.238556+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "rowancheung": {
-    "first_seen": "2026-12-08T13:50:24.498593+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "SpaceX": {
-    "first_seen": "2026-12-08T13:50:26.539145+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:38:28.570597+00:00",
-    "tweet_counts_history": [
-      8
-    ]
-  },
-  "hwchase17": {
-    "first_seen": "2026-12-08T13:50:33.625957+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "Tesla": {
-    "first_seen": "2026-12-08T13:50:57.788316+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:38:49.162053+00:00",
-    "tweet_counts_history": [
-      2
     ]
   },
   "vikingmute": {
-    "first_seen": "2026-12-08T13:50:57.855960+00:00",
+    "first_seen": "2026-12-09T15:24:43.643321+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:50:57.855960+00:00",
+    "last_tweet_date": "2026-12-09T15:24:43.643321+00:00",
     "tweet_counts_history": [
-      6
+      4
     ]
   },
+  "Microsoft": {
+    "first_seen": "2026-12-09T15:24:50.967107+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
   "Reuters": {
-    "first_seen": "2026-12-08T13:51:27.385273+00:00",
+    "first_seen": "2026-12-09T15:25:02.540898+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:51:27.385273+00:00",
+    "last_tweet_date": "2026-12-09T15:25:02.540898+00:00",
     "tweet_counts_history": [
       20
     ]
   },
-  "c_valenzuelab": {
-    "first_seen": "2026-12-08T13:51:31.778558+00:00",
-    "total_scans": 2,
+  "GoldmanSachs": {
+    "first_seen": "2026-12-09T15:25:17.512976+00:00",
+    "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:39:07.429770+00:00",
+    "last_tweet_date": "2026-12-09T15:25:17.512976+00:00",
     "tweet_counts_history": [
-      2
+      1
     ]
   },
-  "jessejenkins": {
-    "first_seen": "2026-12-08T13:51:40.327553+00:00",
+  "Kimi_Moonshot": {
+    "first_seen": "2026-12-09T15:25:26.103129+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -890,19 +754,28 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "GoldmanSachs": {
-    "first_seen": "2026-12-08T13:51:43.932533+00:00",
-    "total_scans": 1,
+  "GoogleDeepMind": {
+    "first_seen": "2026-12-09T15:25:39.740430+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:51:43.932533+00:00",
+    "last_tweet_date": "2026-12-09T16:13:05.564523+00:00",
     "tweet_counts_history": [
       1
     ]
   },
   "BradSetser": {
-    "first_seen": "2026-12-08T13:52:17.844344+00:00",
+    "first_seen": "2026-12-09T15:25:50.022894+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "Qualcomm": {
+    "first_seen": "2026-12-09T15:26:00.117235+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -911,184 +784,157 @@
     "tweet_counts_history": []
   },
   "CharlieBilello": {
-    "first_seen": "2026-12-08T13:52:36.508629+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "dylan522p": {
-    "first_seen": "2026-12-08T13:52:44.575051+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Gavekal": {
-    "first_seen": "2026-12-08T13:52:53.554728+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "mikeyk": {
-    "first_seen": "2026-12-08T13:52:54.406833+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "KobeissiLetter": {
-    "first_seen": "2026-12-08T13:53:08.782509+00:00",
+    "first_seen": "2026-12-09T15:26:04.904173+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:53:08.782509+00:00",
+    "last_tweet_date": "2026-12-09T15:26:04.904173+00:00",
     "tweet_counts_history": [
       12
     ]
   },
-  "jensenhuang": {
-    "first_seen": "2026-12-08T13:53:20.427588+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "satyanadella": {
-    "first_seen": "2026-12-08T13:53:26.258795+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "MacroCharts": {
-    "first_seen": "2026-12-08T13:53:26.307920+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "NewYorker": {
-    "first_seen": "2026-12-08T13:53:43.646245+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:53:43.646245+00:00",
-    "tweet_counts_history": [
-      20
-    ]
-  },
-  "v0": {
-    "first_seen": "2026-12-08T13:53:57.759652+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "SawyerMerritt": {
-    "first_seen": "2026-12-08T13:53:58.977697+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:53:58.977697+00:00",
-    "tweet_counts_history": [
-      10
-    ]
-  },
-  "YahooFinance": {
-    "first_seen": "2026-12-08T13:54:15.653800+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:54:15.653800+00:00",
-    "tweet_counts_history": [
-      17
-    ]
-  },
-  "leijun": {
-    "first_seen": "2026-12-08T13:54:22.359551+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "zhipuai": {
-    "first_seen": "2026-12-08T13:54:31.675915+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "leixing77": {
-    "first_seen": "2026-12-08T13:54:33.027802+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:54:33.027802+00:00",
-    "tweet_counts_history": [
-      4
-    ]
-  },
-  "nytimesworld": {
-    "first_seen": "2026-12-08T13:55:01.038730+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "mustafasuleyman": {
-    "first_seen": "2026-12-08T13:55:04.209208+00:00",
+  "LisaSu": {
+    "first_seen": "2026-12-09T15:26:14.587033+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:40:36.539311+00:00",
+    "last_tweet_date": "2026-12-09T16:13:31.393133+00:00",
     "tweet_counts_history": [
       2
     ]
   },
+  "Gavekal": {
+    "first_seen": "2026-12-09T15:26:19.208308+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "KobeissiLetter": {
+    "first_seen": "2026-12-09T15:26:33.179172+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:26:33.179172+00:00",
+    "tweet_counts_history": [
+      15
+    ]
+  },
+  "MacroCharts": {
+    "first_seen": "2026-12-09T15:26:50.297309+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:26:50.297309+00:00",
+    "tweet_counts_history": [
+      1
+    ]
+  },
+  "Midjourney": {
+    "first_seen": "2026-12-09T15:26:50.692690+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "SoftBank_Group": {
+    "first_seen": "2026-12-09T15:27:01.957034+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "NewYorker": {
+    "first_seen": "2026-12-09T15:27:04.708008+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:27:04.708008+00:00",
+    "tweet_counts_history": [
+      20
+    ]
+  },
+  "SawyerMerritt": {
+    "first_seen": "2026-12-09T15:27:21.735961+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:27:21.735961+00:00",
+    "tweet_counts_history": [
+      25
+    ]
+  },
+  "Supermicro": {
+    "first_seen": "2026-12-09T15:27:34.142411+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "YahooFinance": {
+    "first_seen": "2026-12-09T15:27:34.892861+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:27:34.892861+00:00",
+    "tweet_counts_history": [
+      20
+    ]
+  },
+  "leixing77": {
+    "first_seen": "2026-12-09T15:27:53.772329+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:27:53.772329+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
+  "OfficialLoganK": {
+    "first_seen": "2026-12-09T15:28:06.444430+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:14:23.359975+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
+  "nytimesworld": {
+    "first_seen": "2026-12-09T15:28:09.926700+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
   "Max33Verstappen": {
-    "first_seen": "2026-12-08T13:55:17.837095+00:00",
+    "first_seen": "2026-12-09T15:28:23.529693+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1099,29 +945,29 @@
     ]
   },
   "redbullracing": {
-    "first_seen": "2026-12-08T13:55:32.085953+00:00",
+    "first_seen": "2026-12-09T15:28:38.125560+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:55:32.085953+00:00",
+    "last_tweet_date": "2026-12-09T15:28:38.125560+00:00",
     "tweet_counts_history": [
-      9
+      2
     ]
   },
-  "sundarpichai": {
-    "first_seen": "2026-12-08T13:55:35.250851+00:00",
+  "SKhynix": {
+    "first_seen": "2026-12-09T15:28:39.785632+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 1,
+    "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": null,
+    "last_tweet_date": "2026-12-09T16:14:48.935248+00:00",
     "tweet_counts_history": [
-      0
+      1
     ]
   },
-  "techreview": {
-    "first_seen": "2026-12-08T13:55:45.483162+00:00",
+  "arm": {
+    "first_seen": "2026-12-09T15:28:48.463576+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1130,18 +976,18 @@
     "tweet_counts_history": []
   },
   "AlexJacquesF1": {
-    "first_seen": "2026-12-08T13:55:51.021808+00:00",
+    "first_seen": "2026-12-09T15:28:54.750580+00:00",
     "total_scans": 1,
     "success_scans": 1,
-    "empty_scans": 0,
+    "empty_scans": 1,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:55:51.021808+00:00",
+    "last_tweet_date": null,
     "tweet_counts_history": [
-      1
+      0
     ]
   },
   "Briatore": {
-    "first_seen": "2026-12-08T13:56:05.690667+00:00",
+    "first_seen": "2026-12-09T15:29:11.936691+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1151,63 +997,8 @@
       0
     ]
   },
-  "wangxing": {
-    "first_seen": "2026-12-08T13:56:11.772761+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "Charles_Leclerc": {
-    "first_seen": "2026-12-08T13:56:19.300144+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "GeorgeRussell63": {
-    "first_seen": "2026-12-08T13:56:34.716747+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "theinformation": {
-    "first_seen": "2026-12-08T13:56:44.256172+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:41:49.550653+00:00",
-    "tweet_counts_history": [
-      19
-    ]
-  },
-  "LandoNorris": {
-    "first_seen": "2026-12-08T13:56:51.239761+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "op7418": {
-    "first_seen": "2026-12-08T13:57:01.150299+00:00",
+  "deepseek_ai": {
+    "first_seen": "2026-12-09T15:29:21.272656+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1215,19 +1006,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "MercedesAMGF1": {
-    "first_seen": "2026-12-08T13:57:08.471787+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:57:08.471787+00:00",
-    "tweet_counts_history": [
-      13
-    ]
-  },
-  "OllieBearman": {
-    "first_seen": "2026-12-08T13:57:26.312648+00:00",
+  "Charles_Leclerc": {
+    "first_seen": "2026-12-09T15:29:25.974428+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1237,10 +1017,21 @@
       0
     ]
   },
-  "benthompson": {
-    "first_seen": "2026-12-08T13:57:43.391935+00:00",
+  "SpaceX": {
+    "first_seen": "2026-12-09T15:29:40.457052+00:00",
     "total_scans": 2,
     "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:15:15.077221+00:00",
+    "tweet_counts_history": [
+      4
+    ]
+  },
+  "GeorgeRussell63": {
+    "first_seen": "2026-12-09T15:29:43.239759+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
     "last_tweet_date": null,
@@ -1248,19 +1039,83 @@
       0
     ]
   },
-  "SChecoPerez": {
-    "first_seen": "2026-12-08T13:57:43.985027+00:00",
+  "hwchase17": {
+    "first_seen": "2026-12-09T15:29:52.381505+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "LandoNorris": {
+    "first_seen": "2026-12-09T15:30:00.359863+00:00",
     "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "Tesla": {
+    "first_seen": "2026-12-09T15:30:13.052121+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T13:57:43.985027+00:00",
+    "last_tweet_date": "2026-12-09T16:15:42.018982+00:00",
     "tweet_counts_history": [
       1
     ]
   },
-  "PeteHuang": {
-    "first_seen": "2026-12-08T13:57:46.057349+00:00",
+  "MercedesAMGF1": {
+    "first_seen": "2026-12-09T15:30:16.108460+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:30:16.108460+00:00",
+    "tweet_counts_history": [
+      16
+    ]
+  },
+  "OllieBearman": {
+    "first_seen": "2026-12-09T15:30:33.191169+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "c_valenzuelab": {
+    "first_seen": "2026-12-09T15:30:47.778014+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:16:02.206676+00:00",
+    "tweet_counts_history": [
+      4
+    ]
+  },
+  "SChecoPerez": {
+    "first_seen": "2026-12-09T15:30:49.021326+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "jessejenkins": {
+    "first_seen": "2026-12-09T15:30:55.421112+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1269,8 +1124,19 @@
     "tweet_counts_history": []
   },
   "TedKravitz": {
-    "first_seen": "2026-12-08T13:57:57.888304+00:00",
+    "first_seen": "2026-12-09T15:31:02.523026+00:00",
     "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "dylan522p": {
+    "first_seen": "2026-12-09T15:31:19.749615+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -1280,7 +1146,7 @@
     ]
   },
   "alex_albon": {
-    "first_seen": "2026-12-08T13:58:14.145274+00:00",
+    "first_seen": "2026-12-09T15:31:21.584360+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1290,19 +1156,8 @@
       0
     ]
   },
-  "9hills": {
-    "first_seen": "2026-12-08T13:58:16.001662+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:42:34.115795+00:00",
-    "tweet_counts_history": [
-      5
-    ]
-  },
-  "kaifulee": {
-    "first_seen": "2026-12-08T13:58:23.387709+00:00",
+  "mikeyk": {
+    "first_seen": "2026-12-09T15:31:27.451688+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1311,7 +1166,7 @@
     "tweet_counts_history": []
   },
   "jakcrawfordrac1": {
-    "first_seen": "2026-12-08T13:58:30.629654+00:00",
+    "first_seen": "2026-12-09T15:31:36.409315+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1321,19 +1176,19 @@
       0
     ]
   },
-  "alliekmiller": {
-    "first_seen": "2026-12-08T13:58:47.551815+00:00",
+  "jensenhuang": {
+    "first_seen": "2026-12-09T15:31:50.390996+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 0,
+    "empty_scans": 1,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:43:01.175334+00:00",
+    "last_tweet_date": null,
     "tweet_counts_history": [
-      2
+      0
     ]
   },
-  "markgurman": {
-    "first_seen": "2026-12-08T13:58:57.451462+00:00",
+  "satyanadella": {
+    "first_seen": "2026-12-09T15:32:01.926495+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1342,7 +1197,7 @@
     "tweet_counts_history": []
   },
   "stakef1team": {
-    "first_seen": "2026-12-08T13:59:01.299689+00:00",
+    "first_seen": "2026-12-09T15:32:08.418737+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1351,7 +1206,7 @@
     "tweet_counts_history": []
   },
   "yukitsunoda07": {
-    "first_seen": "2026-12-08T13:59:17.238588+00:00",
+    "first_seen": "2026-12-09T15:32:24.431209+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1361,19 +1216,17 @@
       0
     ]
   },
-  "karaswisher": {
-    "first_seen": "2026-12-08T13:59:23.847396+00:00",
+  "v0": {
+    "first_seen": "2026-12-09T15:32:34.209750+00:00",
     "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
     "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
+    "tweet_counts_history": []
   },
   "Guggenheim": {
-    "first_seen": "2026-12-08T13:59:31.069604+00:00",
+    "first_seen": "2026-12-09T15:32:40.272267+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1383,19 +1236,19 @@
       0
     ]
   },
-  "mazhengbo": {
-    "first_seen": "2026-12-08T13:59:55.999932+00:00",
+  "leijun": {
+    "first_seen": "2026-12-09T15:32:53.503024+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 1,
+    "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": null,
+    "last_tweet_date": "2026-12-09T16:17:04.883916+00:00",
     "tweet_counts_history": [
-      0
+      1
     ]
   },
-  "swyx": {
-    "first_seen": "2026-12-08T14:00:01.197931+00:00",
+  "zhipuai": {
+    "first_seen": "2026-12-09T15:33:05.910493+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1404,7 +1257,7 @@
     "tweet_counts_history": []
   },
   "hansulrichobrist": {
-    "first_seen": "2026-12-08T14:00:03.596746+00:00",
+    "first_seen": "2026-12-09T15:33:15.553901+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1412,8 +1265,19 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
+  "mustafasuleyman": {
+    "first_seen": "2026-12-09T15:33:24.575309+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:17:28.754929+00:00",
+    "tweet_counts_history": [
+      4
+    ]
+  },
   "ArtMonthly": {
-    "first_seen": "2026-12-08T14:00:28.424614+00:00",
+    "first_seen": "2026-12-09T15:33:29.030386+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1424,29 +1288,29 @@
     ]
   },
   "ArtTactic": {
-    "first_seen": "2026-12-08T14:00:50.842480+00:00",
+    "first_seen": "2026-12-09T15:33:43.187742+00:00",
     "total_scans": 1,
     "success_scans": 1,
-    "empty_scans": 1,
+    "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": null,
+    "last_tweet_date": "2026-12-09T15:33:43.187742+00:00",
     "tweet_counts_history": [
-      0
+      2
     ]
   },
-  "technology": {
-    "first_seen": "2026-12-08T14:00:55.260812+00:00",
+  "sundarpichai": {
+    "first_seen": "2026-12-09T15:33:56.014961+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 1,
+    "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": null,
+    "last_tweet_date": "2026-12-09T16:17:54.146758+00:00",
     "tweet_counts_history": [
-      0
+      4
     ]
   },
   "ChisenhaleGal": {
-    "first_seen": "2026-12-08T14:01:07.350222+00:00",
+    "first_seen": "2026-12-09T15:34:01.302707+00:00",
     "total_scans": 1,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1456,8 +1320,8 @@
       0
     ]
   },
-  "Bloomberg": {
-    "first_seen": "2026-12-08T14:01:14.767521+00:00",
+  "techreview": {
+    "first_seen": "2026-12-09T15:34:08.356998+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1466,19 +1330,8 @@
     "tweet_counts_history": []
   },
   "GContinua": {
-    "first_seen": "2026-12-08T14:01:24.668510+00:00",
+    "first_seen": "2026-12-09T15:34:15.052359+00:00",
     "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "markets": {
-    "first_seen": "2026-12-08T14:01:29.085943+00:00",
-    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -1488,8 +1341,214 @@
     ]
   },
   "Hoor": {
-    "first_seen": "2026-12-08T14:01:39.472786+00:00",
+    "first_seen": "2026-12-09T15:34:28.476742+00:00",
     "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "wangxing": {
+    "first_seen": "2026-12-09T15:34:28.712178+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "op7418": {
+    "first_seen": "2026-12-09T15:34:42.755422+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "Lisson_Gallery": {
+    "first_seen": "2026-12-09T15:34:44.457629+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "theinformation": {
+    "first_seen": "2026-12-09T15:35:00.573017+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:18:46.682042+00:00",
+    "tweet_counts_history": [
+      20
+    ]
+  },
+  "RichardOrlinski": {
+    "first_seen": "2026-12-09T15:35:01.015427+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "PeteHuang": {
+    "first_seen": "2026-12-09T15:35:15.354182+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "Sothebys": {
+    "first_seen": "2026-12-09T15:35:18.861991+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:35:18.861991+00:00",
+    "tweet_counts_history": [
+      5
+    ]
+  },
+  "artsy": {
+    "first_seen": "2026-12-09T15:35:36.232035+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:35:36.232035+00:00",
+    "tweet_counts_history": [
+      3
+    ]
+  },
+  "kaifulee": {
+    "first_seen": "2026-12-09T15:35:47.784447+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "designmilk": {
+    "first_seen": "2026-12-09T15:35:52.715530+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T15:35:52.715530+00:00",
+    "tweet_counts_history": [
+      3
+    ]
+  },
+  "benthompson": {
+    "first_seen": "2026-12-09T15:36:02.748533+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "jerrysaltz": {
+    "first_seen": "2026-12-09T15:36:07.706833+00:00",
+    "total_scans": 1,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "markgurman": {
+    "first_seen": "2026-12-09T15:36:22.272183+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "9hills": {
+    "first_seen": "2026-12-09T15:36:34.528468+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:19:41.533582+00:00",
+    "tweet_counts_history": [
+      9
+    ]
+  },
+  "thewhitepube": {
+    "first_seen": "2026-12-09T15:36:39.726024+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "alliekmiller": {
+    "first_seen": "2026-12-09T15:37:04.950253+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:20:06.920642+00:00",
+    "tweet_counts_history": [
+      3
+    ]
+  },
+  "swyx": {
+    "first_seen": "2026-12-09T15:37:25.495961+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "karaswisher": {
+    "first_seen": "2026-12-09T15:37:38.260659+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "Bloomberg": {
+    "first_seen": "2026-12-09T15:37:56.161802+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "mazhengbo": {
+    "first_seen": "2026-12-09T15:38:10.839610+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -1499,7 +1558,7 @@
     ]
   },
   "WSJ": {
-    "first_seen": "2026-12-08T14:01:45.804229+00:00",
+    "first_seen": "2026-12-09T15:38:26.445296+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1507,9 +1566,38 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "Lisson_Gallery": {
-    "first_seen": "2026-12-08T14:01:56.525904+00:00",
-    "total_scans": 1,
+  "RayDalio": {
+    "first_seen": "2026-12-09T15:38:57.306394+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "technology": {
+    "first_seen": "2026-12-09T15:39:12.768613+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "CNNI": {
+    "first_seen": "2026-12-09T15:39:29.507049+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "markets": {
+    "first_seen": "2026-12-09T15:39:44.527568+00:00",
+    "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
     "error_count": 0,
@@ -1519,29 +1607,18 @@
     ]
   },
   "FT": {
-    "first_seen": "2026-12-08T14:02:01.436672+00:00",
+    "first_seen": "2026-12-09T15:40:18.353896+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:45:03.592298+00:00",
+    "last_tweet_date": "2026-12-09T16:22:02.115563+00:00",
     "tweet_counts_history": [
       20
     ]
   },
-  "RichardOrlinski": {
-    "first_seen": "2026-12-08T14:02:14.169852+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "RayDalio": {
-    "first_seen": "2026-12-08T14:02:18.126764+00:00",
+  "DailyShot": {
+    "first_seen": "2026-12-09T15:40:32.493811+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1550,49 +1627,27 @@
     "tweet_counts_history": []
   },
   "BespokeInvest": {
-    "first_seen": "2026-12-08T14:02:36.253478+00:00",
+    "first_seen": "2026-12-09T15:40:52.065004+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:45:28.607889+00:00",
+    "last_tweet_date": "2026-12-09T16:22:23.862398+00:00",
     "tweet_counts_history": [
-      20
+      19
     ]
   },
-  "Sothebys": {
-    "first_seen": "2026-12-08T14:02:38.049218+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:02:38.049218+00:00",
-    "tweet_counts_history": [
-      5
-    ]
-  },
-  "CNNI": {
-    "first_seen": "2026-12-08T14:02:53.778153+00:00",
+  "Hedgeye": {
+    "first_seen": "2026-12-09T15:41:03.963443+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
     "error_count": 2,
     "last_tweet_date": null,
     "tweet_counts_history": []
-  },
-  "artsy": {
-    "first_seen": "2026-12-08T14:02:57.274860+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:02:57.274860+00:00",
-    "tweet_counts_history": [
-      2
-    ]
   },
   "CathieDWood": {
-    "first_seen": "2026-12-08T14:03:10.060535+00:00",
+    "first_seen": "2026-12-09T15:41:20.579731+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1602,30 +1657,8 @@
       0
     ]
   },
-  "designmilk": {
-    "first_seen": "2026-12-08T14:03:12.357988+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:03:12.357988+00:00",
-    "tweet_counts_history": [
-      2
-    ]
-  },
-  "jerrysaltz": {
-    "first_seen": "2026-12-08T14:03:29.761440+00:00",
-    "total_scans": 1,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "DailyShot": {
-    "first_seen": "2026-12-08T14:03:54.903129+00:00",
+  "LynAldenContact": {
+    "first_seen": "2026-12-09T15:41:36.861961+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1633,8 +1666,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "thewhitepube": {
-    "first_seen": "2026-12-08T14:04:04.097725+00:00",
+  "MarketWatch": {
+    "first_seen": "2026-12-09T15:42:11.333044+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1643,18 +1676,18 @@
     "tweet_counts_history": []
   },
   "Forbes": {
-    "first_seen": "2026-12-08T14:04:12.766851+00:00",
+    "first_seen": "2026-12-09T15:42:18.941560+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:46:17.547910+00:00",
+    "last_tweet_date": "2026-12-09T16:23:03.124719+00:00",
     "tweet_counts_history": [
       20
     ]
   },
-  "Hedgeye": {
-    "first_seen": "2026-12-08T14:04:27.597677+00:00",
+  "RealVision": {
+    "first_seen": "2026-12-09T15:42:45.430768+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1663,27 +1696,18 @@
     "tweet_counts_history": []
   },
   "IMFNews": {
-    "first_seen": "2026-12-08T14:04:43.938483+00:00",
+    "first_seen": "2026-12-09T15:42:52.540630+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:46:39.775397+00:00",
+    "last_tweet_date": "2026-12-09T16:23:31.072720+00:00",
     "tweet_counts_history": [
-      3
+      2
     ]
   },
-  "LynAldenContact": {
-    "first_seen": "2026-12-08T14:05:13.227577+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
   "MacroAlf": {
-    "first_seen": "2026-12-08T14:05:13.380790+00:00",
+    "first_seen": "2026-12-09T15:43:24.738686+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1693,19 +1717,28 @@
       0
     ]
   },
+  "TashaArk": {
+    "first_seen": "2026-12-09T15:43:46.982947+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
   "MorganStanley": {
-    "first_seen": "2026-12-08T14:05:44.018304+00:00",
+    "first_seen": "2026-12-09T15:43:55.289906+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:47:29.867422+00:00",
+    "last_tweet_date": "2026-12-09T16:24:23.146074+00:00",
     "tweet_counts_history": [
-      3
+      1
     ]
   },
-  "MarketWatch": {
-    "first_seen": "2026-12-08T14:05:48.247637+00:00",
+  "azadessa": {
+    "first_seen": "2026-12-09T15:44:18.270461+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1714,18 +1747,27 @@
     "tweet_counts_history": []
   },
   "RuiMa": {
-    "first_seen": "2026-12-08T14:06:17.186919+00:00",
+    "first_seen": "2026-12-09T15:44:29.875034+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:47:57.979592+00:00",
+    "last_tweet_date": "2026-12-09T16:24:46.322265+00:00",
     "tweet_counts_history": [
       12
     ]
   },
-  "RealVision": {
-    "first_seen": "2026-12-08T14:06:18.972805+00:00",
+  "michaeljburry": {
+    "first_seen": "2026-12-09T15:44:50.830879+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "F1": {
+    "first_seen": "2026-12-09T15:45:21.280695+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1734,18 +1776,18 @@
     "tweet_counts_history": []
   },
   "TheEconomist": {
-    "first_seen": "2026-12-08T14:07:15.784424+00:00",
+    "first_seen": "2026-12-09T15:45:32.811192+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:48:16.643117+00:00",
+    "last_tweet_date": "2026-12-09T16:25:10.919349+00:00",
     "tweet_counts_history": [
       19
     ]
   },
-  "TashaArk": {
-    "first_seen": "2026-12-08T14:07:21.908690+00:00",
+  "LewisHamilton": {
+    "first_seen": "2026-12-09T15:45:51.135446+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1754,7 +1796,7 @@
     "tweet_counts_history": []
   },
   "balajis": {
-    "first_seen": "2026-12-08T14:07:49.290676+00:00",
+    "first_seen": "2026-12-09T15:46:03.644706+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1764,28 +1806,19 @@
       0
     ]
   },
-  "azadessa": {
-    "first_seen": "2026-12-08T14:07:52.466527+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
   "michaelxpettis": {
-    "first_seen": "2026-12-08T14:08:20.514725+00:00",
+    "first_seen": "2026-12-09T15:46:35.441512+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:49:03.281140+00:00",
+    "last_tweet_date": "2026-12-09T16:25:52.025271+00:00",
     "tweet_counts_history": [
-      5
+      3
     ]
   },
-  "michaeljburry": {
-    "first_seen": "2026-12-08T14:08:24.099078+00:00",
+  "ScuderiaFerrari": {
+    "first_seen": "2026-12-09T15:46:54.329401+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1794,18 +1827,18 @@
     "tweet_counts_history": []
   },
   "fia": {
-    "first_seen": "2026-12-08T14:08:53.552272+00:00",
+    "first_seen": "2026-12-09T15:47:09.465829+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:49:24.810822+00:00",
+    "last_tweet_date": "2026-12-09T16:26:17.442345+00:00",
     "tweet_counts_history": [
       1
     ]
   },
-  "F1": {
-    "first_seen": "2026-12-08T14:09:00.991925+00:00",
+  "AlpineF1Team": {
+    "first_seen": "2026-12-09T15:47:24.504049+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1814,96 +1847,16 @@
     "tweet_counts_history": []
   },
   "williamsf1": {
-    "first_seen": "2026-12-08T14:09:23.691138+00:00",
+    "first_seen": "2026-12-09T15:47:41.065712+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
     "error_count": 2,
     "last_tweet_date": null,
     "tweet_counts_history": []
-  },
-  "LewisHamilton": {
-    "first_seen": "2026-12-08T14:10:13.250328+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "AlbertFabrega": {
-    "first_seen": "2026-12-08T14:10:28.697324+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:50:22.518328+00:00",
-    "tweet_counts_history": [
-      1
-    ]
-  },
-  "AstonMartinF1": {
-    "first_seen": "2026-12-08T14:10:58.473714+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:50:41.542853+00:00",
-    "tweet_counts_history": [
-      5
-    ]
-  },
-  "ScuderiaFerrari": {
-    "first_seen": "2026-12-08T14:11:27.746757+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "Carlossainz55": {
-    "first_seen": "2026-12-08T14:11:32.291101+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "AlpineF1Team": {
-    "first_seen": "2026-12-08T14:12:03.229598+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "F_Vasseur": {
-    "first_seen": "2026-12-08T14:12:07.262033+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
   },
   "CadillacVSeries": {
-    "first_seen": "2026-12-08T14:12:35.654417+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "JamesVowles": {
-    "first_seen": "2026-12-08T14:12:39.964154+00:00",
+    "first_seen": "2026-12-09T15:47:58.662636+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1912,7 +1865,7 @@
     "tweet_counts_history": []
   },
   "ChrisMedlandF1": {
-    "first_seen": "2026-12-08T14:13:05.795852+00:00",
+    "first_seen": "2026-12-09T15:48:30.013921+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1920,8 +1873,97 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
+  "AlbertFabrega": {
+    "first_seen": "2026-12-09T15:48:43.421692+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:27:16.856040+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
   "HulkHulkenberg": {
-    "first_seen": "2026-12-08T14:13:38.405848+00:00",
+    "first_seen": "2026-12-09T15:49:01.163433+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "AstonMartinF1": {
+    "first_seen": "2026-12-09T15:49:16.556363+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:27:36.248684+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
+  "Carlossainz55": {
+    "first_seen": "2026-12-09T15:49:48.651364+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "LiamLawson30": {
+    "first_seen": "2026-12-09T15:50:04.000394+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "F_Vasseur": {
+    "first_seen": "2026-12-09T15:50:22.949928+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "Motorsport": {
+    "first_seen": "2026-12-09T15:50:36.624255+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "JamesVowles": {
+    "first_seen": "2026-12-09T15:50:58.259929+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "OscarPiastri": {
+    "first_seen": "2026-12-09T15:51:09.194190+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "ScarbsTech": {
+    "first_seen": "2026-12-09T15:51:38.634188+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -1930,18 +1972,27 @@
     "tweet_counts_history": []
   },
   "McLarenF1": {
-    "first_seen": "2026-12-08T14:13:40.430582+00:00",
+    "first_seen": "2026-12-09T15:52:01.779940+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:52:32.353698+00:00",
+    "last_tweet_date": "2026-12-09T16:29:25.003404+00:00",
     "tweet_counts_history": [
-      13
+      17
     ]
   },
+  "ValtteriBottas": {
+    "first_seen": "2026-12-09T15:52:12.273529+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
   "OconEsteban": {
-    "first_seen": "2026-12-08T14:14:14.148338+00:00",
+    "first_seen": "2026-12-09T15:52:31.313533+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -1952,107 +2003,7 @@
     ]
   },
   "PierreGASLY": {
-    "first_seen": "2026-12-08T14:14:46.310753+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:53:16.522904+00:00",
-    "tweet_counts_history": [
-      1
-    ]
-  },
-  "LiamLawson30": {
-    "first_seen": "2026-12-08T14:14:49.307855+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "SkySportsF1": {
-    "first_seen": "2026-12-08T14:15:19.248973+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:53:41.064354+00:00",
-    "tweet_counts_history": [
-      2
-    ]
-  },
-  "Motorsport": {
-    "first_seen": "2026-12-08T14:15:20.105567+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "ZhouGuanyu24": {
-    "first_seen": "2026-12-08T14:15:51.257830+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "OscarPiastri": {
-    "first_seen": "2026-12-08T14:15:54.957916+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "ScarbsTech": {
-    "first_seen": "2026-12-08T14:16:26.759375+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "antone11i": {
-    "first_seen": "2026-12-08T14:16:55.509097+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "ValtteriBottas": {
-    "first_seen": "2026-12-08T14:16:59.906937+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "leonardoforna": {
-    "first_seen": "2026-12-08T14:17:26.900421+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "wbuxton": {
-    "first_seen": "2026-12-08T14:17:58.617120+00:00",
+    "first_seen": "2026-12-09T15:53:01.525217+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2063,7 +2014,7 @@
     ]
   },
   "alo_oficial": {
-    "first_seen": "2026-12-08T14:18:00.616174+00:00",
+    "first_seen": "2026-12-09T15:53:14.414632+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2071,8 +2022,57 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "Tate": {
-    "first_seen": "2026-12-08T14:18:29.266782+00:00",
+  "SkySportsF1": {
+    "first_seen": "2026-12-09T15:53:37.481479+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:30:36.191637+00:00",
+    "tweet_counts_history": [
+      2
+    ]
+  },
+  "lawrobarretto": {
+    "first_seen": "2026-12-09T15:53:44.754608+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "ZhouGuanyu24": {
+    "first_seen": "2026-12-09T15:54:13.142933+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:30:54.507738+00:00",
+    "tweet_counts_history": [
+      1
+    ]
+  },
+  "visacashapprb": {
+    "first_seen": "2026-12-09T15:54:17.762819+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "MuseumModernArt": {
+    "first_seen": "2026-12-09T15:54:53.869354+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "antone11i": {
+    "first_seen": "2026-12-09T15:55:13.707811+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2082,57 +2082,8 @@
       0
     ]
   },
-  "lawrobarretto": {
-    "first_seen": "2026-12-08T14:18:34.768354+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "refikanadol": {
-    "first_seen": "2026-12-08T14:19:01.430714+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:55:58.858147+00:00",
-    "tweet_counts_history": [
-      2
-    ]
-  },
-  "visacashapprb": {
-    "first_seen": "2026-12-08T14:19:03.952332+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "MuseumModernArt": {
-    "first_seen": "2026-12-08T14:19:38.925605+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "ArtBasel": {
-    "first_seen": "2026-12-08T14:20:04.744244+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 0,
-    "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:56:37.500736+00:00",
-    "tweet_counts_history": [
-      2
-    ]
-  },
   "metmuseum": {
-    "first_seen": "2026-12-08T14:20:11.707382+00:00",
+    "first_seen": "2026-12-09T15:55:22.959850+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2140,30 +2091,30 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "ArtReview_": {
-    "first_seen": "2026-12-08T14:20:37.173118+00:00",
+  "leonardoforna": {
+    "first_seen": "2026-12-09T15:55:44.414055+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 0,
+    "empty_scans": 1,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:57:15.552163+00:00",
+    "last_tweet_date": null,
     "tweet_counts_history": [
-      10
+      0
     ]
   },
-  "Artnet": {
-    "first_seen": "2026-12-08T14:21:09.378448+00:00",
+  "wbuxton": {
+    "first_seen": "2026-12-09T15:56:18.449263+00:00",
     "total_scans": 2,
     "success_scans": 1,
-    "empty_scans": 0,
+    "empty_scans": 1,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:57:56.105831+00:00",
+    "last_tweet_date": null,
     "tweet_counts_history": [
-      1
+      0
     ]
   },
   "ARTnews": {
-    "first_seen": "2026-12-08T14:21:17.216117+00:00",
+    "first_seen": "2026-12-09T15:56:24.846649+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2171,8 +2122,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "CubittGallery": {
-    "first_seen": "2026-12-08T14:21:40.256147+00:00",
+  "Tate": {
+    "first_seen": "2026-12-09T15:56:50.117282+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2183,7 +2134,7 @@
     ]
   },
   "ArtRabbit": {
-    "first_seen": "2026-12-08T14:21:49.213074+00:00",
+    "first_seen": "2026-12-09T15:56:59.532054+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2191,8 +2142,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "HauserWirth": {
-    "first_seen": "2026-12-08T14:22:12.552524+00:00",
+  "refikanadol": {
+    "first_seen": "2026-12-09T15:57:23.858220+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2203,7 +2154,7 @@
     ]
   },
   "Artforum": {
-    "first_seen": "2026-12-08T14:22:19.750422+00:00",
+    "first_seen": "2026-12-09T15:57:30.347766+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2212,7 +2163,7 @@
     "tweet_counts_history": []
   },
   "ChristiesInc": {
-    "first_seen": "2026-12-08T14:22:50.314220+00:00",
+    "first_seen": "2026-12-09T15:57:59.188330+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2220,37 +2171,50 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "LaBiennale": {
-    "first_seen": "2026-12-08T14:23:16.847012+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "Gagosian": {
-    "first_seen": "2026-12-08T14:23:19.763871+00:00",
-    "total_scans": 2,
-    "success_scans": 0,
-    "empty_scans": 0,
-    "error_count": 2,
-    "last_tweet_date": null,
-    "tweet_counts_history": []
-  },
-  "MoMAPS1": {
-    "first_seen": "2026-12-08T14:23:50.380653+00:00",
+  "ArtBasel": {
+    "first_seen": "2026-12-09T15:58:26.500525+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 0,
     "error_count": 0,
-    "last_tweet_date": "2026-12-08T14:59:39.881234+00:00",
+    "last_tweet_date": "2026-12-09T16:33:16.832541+00:00",
     "tweet_counts_history": [
-      1
+      2
+    ]
+  },
+  "Gagosian": {
+    "first_seen": "2026-12-09T15:58:27.828522+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "ArtReview_": {
+    "first_seen": "2026-12-09T15:58:58.304243+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:33:37.554760+00:00",
+    "tweet_counts_history": [
+      4
+    ]
+  },
+  "Artnet": {
+    "first_seen": "2026-12-09T15:59:29.562744+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 0,
+    "error_count": 0,
+    "last_tweet_date": "2026-12-09T16:33:57.588830+00:00",
+    "tweet_counts_history": [
+      3
     ]
   },
   "ICALondon": {
-    "first_seen": "2026-12-08T14:24:21.815077+00:00",
+    "first_seen": "2026-12-09T15:59:29.758177+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2258,19 +2222,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "SerpentineUK": {
-    "first_seen": "2026-12-08T14:24:22.666687+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
-  },
-  "alvanoto": {
-    "first_seen": "2026-12-08T14:24:55.568894+00:00",
+  "CubittGallery": {
+    "first_seen": "2026-12-09T16:00:02.890767+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2281,7 +2234,7 @@
     ]
   },
   "MarianGoodman": {
-    "first_seen": "2026-12-08T14:24:57.005772+00:00",
+    "first_seen": "2026-12-09T16:00:03.211418+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2290,7 +2243,7 @@
     "tweet_counts_history": []
   },
   "SFMOMA": {
-    "first_seen": "2026-12-08T14:25:27.768989+00:00",
+    "first_seen": "2026-12-09T16:00:33.018422+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2298,8 +2251,8 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "davidzwirner": {
-    "first_seen": "2026-12-08T14:25:28.371909+00:00",
+  "HauserWirth": {
+    "first_seen": "2026-12-09T16:00:36.233241+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2310,27 +2263,16 @@
     ]
   },
   "WhiteCube": {
-    "first_seen": "2026-12-08T14:25:57.835322+00:00",
+    "first_seen": "2026-12-09T16:01:05.445520+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
     "error_count": 2,
     "last_tweet_date": null,
     "tweet_counts_history": []
-  },
-  "hyperallergic": {
-    "first_seen": "2026-12-08T14:26:30.809421+00:00",
-    "total_scans": 2,
-    "success_scans": 1,
-    "empty_scans": 1,
-    "error_count": 0,
-    "last_tweet_date": null,
-    "tweet_counts_history": [
-      0
-    ]
   },
   "curiousoctopus": {
-    "first_seen": "2026-12-08T14:26:32.072561+00:00",
+    "first_seen": "2026-12-09T16:01:38.730114+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2338,8 +2280,17 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
-  "pacegallery": {
-    "first_seen": "2026-12-08T14:27:01.687556+00:00",
+  "LaBiennale": {
+    "first_seen": "2026-12-09T16:01:42.230043+00:00",
+    "total_scans": 2,
+    "success_scans": 0,
+    "empty_scans": 0,
+    "error_count": 2,
+    "last_tweet_date": null,
+    "tweet_counts_history": []
+  },
+  "MoMAPS1": {
+    "first_seen": "2026-12-09T16:02:12.604578+00:00",
     "total_scans": 2,
     "success_scans": 1,
     "empty_scans": 1,
@@ -2350,16 +2301,38 @@
     ]
   },
   "galerieperrotin": {
-    "first_seen": "2026-12-08T14:27:36.468780+00:00",
+    "first_seen": "2026-12-09T16:02:45.065525+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
     "error_count": 2,
     "last_tweet_date": null,
     "tweet_counts_history": []
+  },
+  "SerpentineUK": {
+    "first_seen": "2026-12-09T16:02:47.410995+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "alvanoto": {
+    "first_seen": "2026-12-09T16:03:19.268412+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
   },
   "klausbiesenbach": {
-    "first_seen": "2026-12-08T14:28:10.240863+00:00",
+    "first_seen": "2026-12-09T16:03:20.272361+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
@@ -2367,13 +2340,46 @@
     "last_tweet_date": null,
     "tweet_counts_history": []
   },
+  "davidzwirner": {
+    "first_seen": "2026-12-09T16:03:52.767904+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
   "whitneymuseum": {
-    "first_seen": "2026-12-08T14:28:42.618264+00:00",
+    "first_seen": "2026-12-09T16:03:54.232503+00:00",
     "total_scans": 2,
     "success_scans": 0,
     "empty_scans": 0,
     "error_count": 2,
     "last_tweet_date": null,
     "tweet_counts_history": []
+  },
+  "hyperallergic": {
+    "first_seen": "2026-12-09T16:04:54.806021+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
+  },
+  "pacegallery": {
+    "first_seen": "2026-12-09T16:05:24.435790+00:00",
+    "total_scans": 2,
+    "success_scans": 1,
+    "empty_scans": 1,
+    "error_count": 0,
+    "last_tweet_date": null,
+    "tweet_counts_history": [
+      0
+    ]
   }
 }
