@@ -2,7 +2,7 @@ httpx
 markdown
 openai
 typesafe-sdk==0.7.5
-playwright
+playwright==1.65.3
 playwright-stealth
 python-dotenv
 questionary
