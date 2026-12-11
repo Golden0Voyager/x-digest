@@ -45,8 +45,10 @@ jobs:
           path: ~/.cache/ms-playwright
           key: ${{ runner.os }}-playwright-${{ hashFiles('requirements.txt') }}
 
+      # 不用 cache-hit 跳过：缓存的浏览器目录可能属于另一个 Playwright build，
+      # 一旦错位就会在 launch 时抛 "Executable doesn't exist"，且永远无法自愈。
+      # playwright install 在目标 build 已存在时是秒级 no-op，显式补齐更安全。
       - name: Install Playwright browsers
-        if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: uv run playwright install chromium
 
       - name: Start CI proxy
